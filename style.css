@@ -137,3 +137,4 @@ td+td{font-weight:600}td{vertical-align:top;overflow-wrap:break-word}.post .note
 .hub li a{display:block;height:100%;background:var(--white);border-radius:18px;padding:18px 20px;text-decoration:none;color:var(--night);font-weight:600;line-height:1.35;box-shadow:0 4px 18px #3b1f8f0f;transition:.2s}
 .hub li a:hover{transform:translateY(-4px);box-shadow:0 12px 28px #3b1f8f24}
 .post .safety{background:#fff4e0;border-left:6px solid var(--amber);border-radius:16px;padding:16px 20px;margin-top:40px;font-size:15px}
+@media print{header,footer,.cta,.crumbs,.safety,nav{display:none!important}body{background:#fff}.table{box-shadow:none}td,th{border:1px solid #999}}
