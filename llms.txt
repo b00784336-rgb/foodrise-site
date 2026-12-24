@@ -1,5 +1,33 @@
 # FoodRise
 > Application iPhone de budget courses et repas, sans connexion bancaire.
+> FoodRise is an iPhone app for grocery and meal budgeting, with no bank connection. App available in English and French. Free to start.
+
+## App
+- [App Store](https://apps.apple.com/app/id6826392009)
+- Contact: contact@food-rise.com
+
+## Home and help pages by language
+- Français: https://food-rise.com/ (help: https://food-rise.com/aide/)
+- English: https://food-rise.com/en/ (help: https://food-rise.com/en/help/)
+- Български: https://food-rise.com/bg/ (help: https://food-rise.com/bg/pomosht/)
+- Dansk: https://food-rise.com/da/ (help: https://food-rise.com/da/hjaelp/)
+- Deutsch: https://food-rise.com/de/ (help: https://food-rise.com/de/hilfe/)
+- Eesti: https://food-rise.com/et/ (help: https://food-rise.com/et/abi/)
+- Ελληνικά: https://food-rise.com/el/ (help: https://food-rise.com/el/voitheia/)
+- Español: https://food-rise.com/es/ (help: https://food-rise.com/es/ayuda/)
+- Hrvatski: https://food-rise.com/hr/ (help: https://food-rise.com/hr/pomoc/)
+- Italiano: https://food-rise.com/it/ (help: https://food-rise.com/it/aiuto/)
+- Latviešu: https://food-rise.com/lv/ (help: https://food-rise.com/lv/palidziba/)
+- Lietuvių: https://food-rise.com/lt/ (help: https://food-rise.com/lt/pagalba/)
+- Magyar: https://food-rise.com/hu/ (help: https://food-rise.com/hu/sugo/)
+- Nederlands: https://food-rise.com/nl/ (help: https://food-rise.com/nl/help/)
+- Polski: https://food-rise.com/pl/ (help: https://food-rise.com/pl/pomoc/)
+- Português: https://food-rise.com/pt/ (help: https://food-rise.com/pt/ajuda/)
+- Română: https://food-rise.com/ro/ (help: https://food-rise.com/ro/ajutor/)
+- Slovenčina: https://food-rise.com/sk/ (help: https://food-rise.com/sk/pomoc/)
+- Slovenščina: https://food-rise.com/sl/ (help: https://food-rise.com/sl/pomoc/)
+- Suomi: https://food-rise.com/fi/ (help: https://food-rise.com/fi/ohje/)
+- Svenska: https://food-rise.com/sv/ (help: https://food-rise.com/sv/hjalp/)
 
 ## Guides
 - [Budget alimentaire par mois : combien prévoir selon ton foyer ?](https://food-rise.com/guides/budget-alimentaire-par-mois): Personne seule, couple, famille : les chiffres Insee et Unaf sur le budget alimentaire par mois, ce qu'ils comptent, et une méthode pour fixer le tien.
