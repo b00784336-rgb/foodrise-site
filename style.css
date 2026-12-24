@@ -138,3 +138,4 @@ td+td{font-weight:600}td{vertical-align:top;overflow-wrap:break-word}.post .note
 .hub li a:hover{transform:translateY(-4px);box-shadow:0 12px 28px #3b1f8f24}
 .post .safety{background:#fff4e0;border-left:6px solid var(--amber);border-radius:16px;padding:16px 20px;margin-top:40px;font-size:15px}
 @media print{header,footer,.cta,.crumbs,.safety,nav{display:none!important}body{background:#fff}.table{box-shadow:none}td,th{border:1px solid #999}}
+.topcta{margin:18px 0 6px}.topcta .btn{white-space:normal;text-align:center}@media print{.topcta{display:none}}
