@@ -19,5 +19,5 @@ document.querySelectorAll('section[id]').forEach(s=>spy.observe(s));
 document.querySelectorAll('.count').forEach(el=>{const txt=el.textContent,m=txt.match(/\d+([.,])\d+/);if(!m||still)return;const end=+m[0].replace(',','.');
  new IntersectionObserver(([e],o)=>{if(!e.isIntersecting)return;o.disconnect();let i=0;const t=setInterval(()=>{i++;el.textContent=txt.replace(m[0],(70-(70-end)*(i/30)).toFixed(2).replace('.',m[1]));if(i>=30)clearInterval(t)},35)},{threshold:.6}).observe(el)});
 const cw=document.getElementById('c-week');
-if(cw){const cp=document.getElementById('c-people'),us=document.documentElement.lang.startsWith('en'),f=n=>us?'$'+Math.round(n).toLocaleString('en-US'):Math.round(n).toLocaleString('fr-FR')+' €',set=(i,v)=>document.getElementById(i).textContent=v;
+if(cw){const cp=document.getElementById('c-people'),us=document.documentElement.lang.startsWith('en'),f=n=>us?'$'+Math.round(n).toLocaleString('en-US'):Math.round(n).toLocaleString(document.documentElement.lang.startsWith('es')?'es-ES':'fr-FR')+' €',set=(i,v)=>document.getElementById(i).textContent=v;
  const run=()=>{const w=Math.max(0,+cw.value||0),p=Math.max(1,+cp.value||1);set('c-month',f(w*52/12));set('c-per',f(w/p));set('c-year',f(w*52))};cw.oninput=cp.oninput=run;run()}
