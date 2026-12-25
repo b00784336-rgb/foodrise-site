@@ -164,10 +164,19 @@
 - [Application de planning repas en famille : partir de votre semaine](https://food-rise.com/guides/application-planning-repas-famille): Agenda familial, menus partagés ou recettes par foyer : des applications de planning repas pour la famille, d'après leurs pages, et comment les tester.
 
 ## Guides (Italiano)
+- https://food-rise.com/it/guides/spesa-media-mensile-per-famiglia
+- https://food-rise.com/it/guides/budget-spesa-studenti-fuori-sede
 - https://food-rise.com/it/guides/cucinare-con-gli-avanzi
+- https://food-rise.com/it/guides/budget-alimentare-familiare
 - https://food-rise.com/it/guides/trucchi-per-risparmiare-sul-cibo
+- https://food-rise.com/it/guides/budget-spesa-per-due-persone
+- https://food-rise.com/it/guides/budget-spesa-famiglia-di-4-persone
+- https://food-rise.com/it/guides/budget-spesa-di-coppia
+- https://food-rise.com/it/guides/budget-spesa-a-persona
 - https://food-rise.com/it/guides/modello-budget-spesa-da-copiare
 - https://food-rise.com/it/guides/consigli-per-risparmiare-sulla-spesa
+- https://food-rise.com/it/guides/quanto-si-spende-al-mese-per-mangiare
+- https://food-rise.com/it/guides/quanto-spendere-al-mese-di-spesa
 - https://food-rise.com/it/guides/come-tagliare-le-spese-alimentari
 - https://food-rise.com/it/guides/come-mangiare-spendendo-poco
 - https://food-rise.com/it/guides/come-fare-la-spesa-economica
@@ -188,6 +197,7 @@
 - https://food-rise.com/it/guides/guida-al-menu-settimanale
 - https://food-rise.com/it/guides/routine-dei-pasti-per-settimane-piene
 - https://food-rise.com/it/guides/menu-settimanale-per-risparmiare
+- https://food-rise.com/it/guides/budget-mensile-per-la-spesa
 - https://food-rise.com/it/guides/ricette-con-quello-che-hai-in-frigo
 - https://food-rise.com/it/guides/consigli-per-una-spesa-intelligente
 - https://food-rise.com/it/guides/meal-prep-della-domenica
