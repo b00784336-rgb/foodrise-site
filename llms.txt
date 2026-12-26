@@ -174,7 +174,10 @@
 - [Application de planning repas en famille : partir de votre semaine](https://food-rise.com/guides/application-planning-repas-famille): Agenda familial, menus partagés ou recettes par foyer : des applications de planning repas pour la famille, d'après leurs pages, et comment les tester.
 
 ## Guides (Italiano)
+- https://food-rise.com/it/guides/spesa-grande-che-resta-fresca-tutta-la-settimana
+- https://food-rise.com/it/guides/spesa-settimanale-con-budget-ridotto
 - https://food-rise.com/it/guides/spesa-media-mensile-per-famiglia
+- https://food-rise.com/it/guides/spese-alimentari-mensili
 - https://food-rise.com/it/guides/budget-spesa-studenti-fuori-sede
 - https://food-rise.com/it/guides/cucinare-con-gli-avanzi
 - https://food-rise.com/it/guides/budget-alimentare-familiare
@@ -182,21 +185,28 @@
 - https://food-rise.com/it/guides/budget-spesa-per-due-persone
 - https://food-rise.com/it/guides/budget-spesa-famiglia-di-4-persone
 - https://food-rise.com/it/guides/budget-spesa-di-coppia
+- https://food-rise.com/it/guides/budget-spesa-per-una-persona
 - https://food-rise.com/it/guides/budget-spesa-a-persona
 - https://food-rise.com/it/guides/modello-budget-spesa-da-copiare
 - https://food-rise.com/it/guides/consigli-per-risparmiare-sulla-spesa
+- https://food-rise.com/it/guides/fare-la-spesa-con-pochi-soldi
 - https://food-rise.com/it/guides/quanto-si-spende-al-mese-per-mangiare
 - https://food-rise.com/it/guides/quanto-spendere-al-mese-di-spesa
 - https://food-rise.com/it/guides/come-tagliare-le-spese-alimentari
 - https://food-rise.com/it/guides/come-mangiare-spendendo-poco
 - https://food-rise.com/it/guides/come-fare-la-spesa-economica
+- https://food-rise.com/it/guides/come-ridurre-il-budget-alimentare
 - https://food-rise.com/it/guides/come-abbassare-lo-scontrino-della-spesa
+- https://food-rise.com/it/guides/come-fare-un-budget-per-la-spesa
 - https://food-rise.com/it/guides/come-conservare-gli-alimenti-piu-a-lungo
 - https://food-rise.com/it/guides/come-far-durare-la-spesa
+- https://food-rise.com/it/guides/come-gestire-il-budget-alimentare
 - https://food-rise.com/it/guides/come-pianificare-i-pasti-per-principianti
 - https://food-rise.com/it/guides/come-fare-meal-prep
+- https://food-rise.com/it/guides/pagare-meno-la-spesa-etichette-e-offerte
 - https://food-rise.com/it/guides/menu-settimanale-in-5-passi
 - https://food-rise.com/it/guides/come-ridurre-lo-spreco-alimentare-in-casa
+- https://food-rise.com/it/guides/obiettivo-risparmio-mensile-sulla-spesa
 - https://food-rise.com/it/guides/come-risparmiare-sul-cibo
 - https://food-rise.com/it/guides/come-risparmiare-sulla-spesa
 - https://food-rise.com/it/guides/come-spendere-meno-al-supermercato
