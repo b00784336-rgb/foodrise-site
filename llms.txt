@@ -248,6 +248,8 @@
 ## Guides (Português)
 - https://food-rise.com/pt/guides/compras-grandes-em-duas-idas-semana
 - https://food-rise.com/pt/guides/lista-de-compras-semanal-para-duas-pessoas
+- https://food-rise.com/pt/guides/lista-de-compras-com-tres-envelopes
+- https://food-rise.com/pt/guides/menu-semanal-para-uma-pessoa-com-orcamento-justo
 - https://food-rise.com/pt/guides/compras-com-um-valor-fixo-pequeno-por-semana
 - https://food-rise.com/pt/guides/lista-semanal-de-compras-com-valor-fixo
 - https://food-rise.com/pt/guides/gasto-medio-supermercado-por-mes
@@ -257,12 +259,15 @@
 - https://food-rise.com/pt/guides/menu-semanal-economico-para-duas-pessoas
 - https://food-rise.com/pt/guides/refeicoes-baratas-e-faceis
 - https://food-rise.com/pt/guides/lista-de-compras-barata-por-prioridades
+- https://food-rise.com/pt/guides/receitas-saudaveis-baratas-num-so-tacho
 - https://food-rise.com/pt/guides/menu-barato-para-duas-pessoas
 - https://food-rise.com/pt/guides/plano-de-meal-prep-barato-com-temas
 - https://food-rise.com/pt/guides/refeicoes-baratas-para-estudantes
 - https://food-rise.com/pt/guides/refeicoes-baratas-para-a-semana-com-tres-bases
+- https://food-rise.com/pt/guides/alimentos-mais-baratos-para-comprar
 - https://food-rise.com/pt/guides/orcamento-de-compras-estudante-universitario
 - https://food-rise.com/pt/guides/cozinhar-com-sobras
+- https://food-rise.com/pt/guides/comer-com-orcamento-por-grupos-de-alimentos
 - https://food-rise.com/pt/guides/orcamento-alimentar-da-familia
 - https://food-rise.com/pt/guides/truques-para-poupar-dinheiro-na-comida
 - https://food-rise.com/pt/guides/orcamento-de-supermercado-para-duas-pessoas
@@ -273,10 +278,15 @@
 - https://food-rise.com/pt/guides/modelo-de-orcamento-para-compras
 - https://food-rise.com/pt/guides/dicas-para-poupar-no-supermercado
 - https://food-rise.com/pt/guides/compras-com-orcamento-apertado-dicas
+- https://food-rise.com/pt/guides/alimentacao-saudavel-com-pouco-dinheiro
 - https://food-rise.com/pt/guides/quanto-custa-a-alimentacao-por-mes
 - https://food-rise.com/pt/guides/quanto-devo-gastar-em-compras-por-mes
 - https://food-rise.com/pt/guides/como-cortar-despesas-com-alimentacao
+- https://food-rise.com/pt/guides/como-comer-equilibrado-sem-gastar-muito
 - https://food-rise.com/pt/guides/como-comer-barato
+- https://food-rise.com/pt/guides/como-comer-com-um-orcamento-mensal-minimo
+- https://food-rise.com/pt/guides/como-comer-com-muito-pouco-dinheiro-por-semana
+- https://food-rise.com/pt/guides/como-comer-com-orcamento-passo-a-passo
 - https://food-rise.com/pt/guides/como-fazer-compras-baratas-comparar-supermercados
 - https://food-rise.com/pt/guides/como-baixar-o-orcamento-de-alimentacao
 - https://food-rise.com/pt/guides/como-reduzir-a-conta-do-supermercado
@@ -312,6 +322,8 @@
 ## Guides (Nederlands)
 - https://food-rise.com/nl/guides/ruime-weekboodschappen-die-vers-blijven
 - https://food-rise.com/nl/guides/ruime-boodschappenlijst-voor-een-week
+- https://food-rise.com/nl/guides/minimale-boodschappenlijst-voor-een-krappe-week
+- https://food-rise.com/nl/guides/weekmenu-met-klein-budget-voor-een-persoon
 - https://food-rise.com/nl/guides/boodschappen-met-klein-weekbedrag
 - https://food-rise.com/nl/guides/kleine-boodschappenlijst-voor-een-week
 - https://food-rise.com/nl/guides/gemiddelde-boodschappenkosten-per-maand
@@ -321,12 +333,15 @@
 - https://food-rise.com/nl/guides/goedkoop-weekmenu-met-14-winterse-maaltijden
 - https://food-rise.com/nl/guides/makkelijke-goedkope-maaltijden-voor-moe-avonden
 - https://food-rise.com/nl/guides/goedkope-boodschappenlijst-op-volgorde
+- https://food-rise.com/nl/guides/goedkope-gezonde-recepten-uit-grote-pan
 - https://food-rise.com/nl/guides/goedkoop-weekmenu-voor-twee-personen
 - https://food-rise.com/nl/guides/goedkoop-mealprepschema-met-avondthemas
 - https://food-rise.com/nl/guides/goedkope-studentenmaaltijden-met-weinig-spullen
 - https://food-rise.com/nl/guides/goedkope-maaltijden-uit-drie-basisrecepten
+- https://food-rise.com/nl/guides/goedkoopste-levensmiddelen-en-hun-gebruik
 - https://food-rise.com/nl/guides/boodschappenbudget-voor-studenten
 - https://food-rise.com/nl/guides/koken-met-restjes
+- https://food-rise.com/nl/guides/budgetboodschappen-per-productgroep
 - https://food-rise.com/nl/guides/eetbudget-voor-gezinnen
 - https://food-rise.com/nl/guides/slimme-bespaartrucs-eten
 - https://food-rise.com/nl/guides/boodschappenbudget-voor-twee-personen
@@ -337,10 +352,15 @@
 - https://food-rise.com/nl/guides/boodschappenbudget-sjabloon
 - https://food-rise.com/nl/guides/bespaartips-boodschappen
 - https://food-rise.com/nl/guides/boodschappen-doen-met-krap-budget
+- https://food-rise.com/nl/guides/gezond-eten-met-weinig-geld-ruiltips
 - https://food-rise.com/nl/guides/wat-kost-eten-per-maand
 - https://food-rise.com/nl/guides/hoeveel-uitgeven-aan-boodschappen-per-maand
 - https://food-rise.com/nl/guides/uitgaven-aan-eten-verlagen
+- https://food-rise.com/nl/guides/gebalanceerd-eten-zonder-veel-uit-te-geven
 - https://food-rise.com/nl/guides/goedkoop-eten
+- https://food-rise.com/nl/guides/eten-met-een-heel-klein-maandbedrag
+- https://food-rise.com/nl/guides/eten-met-bijna-geen-geld-deze-week
+- https://food-rise.com/nl/guides/eten-met-een-budget-stappenplan
 - https://food-rise.com/nl/guides/goedkoop-boodschappen-doen
 - https://food-rise.com/nl/guides/eetbudget-stap-voor-stap-verlagen
 - https://food-rise.com/nl/guides/boodschappenbon-verlagen
@@ -376,6 +396,8 @@
 ## Guides (Polski)
 - https://food-rise.com/pl/guides/duze-zakupy-na-caly-tydzien
 - https://food-rise.com/pl/guides/lista-zakupow-na-tydzien-dla-dwoch
+- https://food-rise.com/pl/guides/lista-zakupow-w-trzech-kopertach
+- https://food-rise.com/pl/guides/skromny-jadlospis-na-tydzien-dla-jednej-osoby
 - https://food-rise.com/pl/guides/maly-tygodniowy-budzet-na-zakupy
 - https://food-rise.com/pl/guides/mala-lista-zakupow-na-tydzien-dla-jednej-osoby
 - https://food-rise.com/pl/guides/ile-srednio-wydaje-sie-na-zakupy-spozywcze
@@ -385,12 +407,15 @@
 - https://food-rise.com/pl/guides/tani-jadlospis-na-tydzien
 - https://food-rise.com/pl/guides/tanie-i-latwe-obiady
 - https://food-rise.com/pl/guides/tania-lista-zakupow
+- https://food-rise.com/pl/guides/tanie-i-zdrowe-przepisy
 - https://food-rise.com/pl/guides/tani-jadlospis-dla-dwoch-osob
 - https://food-rise.com/pl/guides/szablon-taniego-meal-prep-na-tydzien
 - https://food-rise.com/pl/guides/tanie-dania-dla-studentow
 - https://food-rise.com/pl/guides/tanie-obiady-na-tydzien-z-trzech-baz
+- https://food-rise.com/pl/guides/najtansze-produkty-i-ich-zastosowanie
 - https://food-rise.com/pl/guides/budzet-studenta-na-jedzenie
 - https://food-rise.com/pl/guides/gotowanie-z-resztek
+- https://food-rise.com/pl/guides/zakupy-wedlug-grup-produktow-na-budzecie
 - https://food-rise.com/pl/guides/rodzinny-budzet-na-jedzenie
 - https://food-rise.com/pl/guides/triki-na-oszczedzanie-na-jedzeniu
 - https://food-rise.com/pl/guides/budzet-na-zakupy-dla-dwoch-osob
@@ -401,10 +426,15 @@
 - https://food-rise.com/pl/guides/budzet-na-zakupy-spozywcze-szablon
 - https://food-rise.com/pl/guides/sposoby-na-tansze-zakupy-spozywcze
 - https://food-rise.com/pl/guides/zakupy-spozywcze-przy-malym-budzecie
+- https://food-rise.com/pl/guides/zdrowe-odzywianie-na-budzecie
 - https://food-rise.com/pl/guides/ile-kosztuje-jedzenie-w-miesiacu
 - https://food-rise.com/pl/guides/ile-przeznaczyc-na-jedzenie-miesiecznie
 - https://food-rise.com/pl/guides/jak-ograniczyc-wydatki-na-jedzenie
+- https://food-rise.com/pl/guides/zbilansowana-dieta-bez-duzych-wydatkow
 - https://food-rise.com/pl/guides/jak-jesc-tanio
+- https://food-rise.com/pl/guides/jak-jesc-przez-miesiac-za-bardzo-mala-kwote
+- https://food-rise.com/pl/guides/jak-jesc-gdy-prawie-nie-ma-pieniedzy
+- https://food-rise.com/pl/guides/jak-jesc-tanio-plan-krok-po-kroku
 - https://food-rise.com/pl/guides/jak-robic-tanie-zakupy-spozywcze
 - https://food-rise.com/pl/guides/jak-obnizyc-wydatki-na-jedzenie-w-4-tygodnie
 - https://food-rise.com/pl/guides/jak-obnizyc-rachunek-za-zakupy
