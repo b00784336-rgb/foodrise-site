@@ -210,28 +210,36 @@
 - https://food-rise.com/it/guides/piano-pasti-settimanale-economico-per-una-persona
 - https://food-rise.com/it/guides/spesa-settimanale-con-budget-ridotto
 - https://food-rise.com/it/guides/lista-spesa-economica-con-cene-settimana
+- https://food-rise.com/it/guides/app-per-risparmiare-sulla-spesa
 - https://food-rise.com/it/guides/spesa-media-mensile-per-famiglia
 - https://food-rise.com/it/guides/spese-alimentari-mensili
 - https://food-rise.com/it/guides/idee-per-cena-economiche
 - https://food-rise.com/it/guides/menu-settimanale-economico-famiglia
 - https://food-rise.com/it/guides/menu-settimanale-invernale-economico
 - https://food-rise.com/it/guides/ricette-economiche-e-facili
+- https://food-rise.com/it/guides/cibi-economici-che-saziano
 - https://food-rise.com/it/guides/lista-della-spesa-economica
+- https://food-rise.com/it/guides/ricette-sane-ed-economiche
 - https://food-rise.com/it/guides/menu-economico-per-due-persone
 - https://food-rise.com/it/guides/meal-prep-economico-settimanale-a-temi
 - https://food-rise.com/it/guides/piatti-economici-per-studenti
 - https://food-rise.com/it/guides/cene-economiche-da-tre-basi
+- https://food-rise.com/it/guides/cene-veloci-ed-economiche
+- https://food-rise.com/it/guides/alimenti-piu-economici-da-comprare
 - https://food-rise.com/it/guides/budget-spesa-studenti-fuori-sede
 - https://food-rise.com/it/guides/cucinare-con-gli-avanzi
+- https://food-rise.com/it/guides/pasti-economici-per-studenti-fuori-sede
 - https://food-rise.com/it/guides/cosa-comprare-con-poco-per-gruppi-di-alimenti
 - https://food-rise.com/it/guides/budget-alimentare-familiare
 - https://food-rise.com/it/guides/trucchi-per-risparmiare-sul-cibo
+- https://food-rise.com/it/guides/app-lista-della-spesa-gratis
 - https://food-rise.com/it/guides/budget-spesa-per-due-persone
 - https://food-rise.com/it/guides/budget-spesa-famiglia-di-4-persone
 - https://food-rise.com/it/guides/budget-spesa-di-coppia
 - https://food-rise.com/it/guides/budget-spesa-per-una-persona
 - https://food-rise.com/it/guides/budget-spesa-a-persona
 - https://food-rise.com/it/guides/modello-budget-spesa-da-copiare
+- https://food-rise.com/it/guides/confronto-prezzi-spesa
 - https://food-rise.com/it/guides/consigli-per-risparmiare-sulla-spesa
 - https://food-rise.com/it/guides/fare-la-spesa-con-pochi-soldi
 - https://food-rise.com/it/guides/mangiare-sano-spendendo-poco
@@ -243,6 +251,7 @@
 - https://food-rise.com/it/guides/mangiare-un-mese-con-pochissimi-soldi
 - https://food-rise.com/it/guides/mangiare-con-pochissimi-soldi-per-una-settimana
 - https://food-rise.com/it/guides/come-mangiare-con-un-budget-limitato
+- https://food-rise.com/it/guides/mangiare-bene-spendendo-poco
 - https://food-rise.com/it/guides/come-fare-la-spesa-economica
 - https://food-rise.com/it/guides/come-ridurre-il-budget-alimentare
 - https://food-rise.com/it/guides/come-abbassare-lo-scontrino-della-spesa
@@ -273,6 +282,7 @@
 - https://food-rise.com/it/guides/meal-prep-della-domenica
 - https://food-rise.com/it/guides/budget-alimentare-settimanale
 - https://food-rise.com/it/guides/lista-della-spesa-settimanale
+- https://food-rise.com/it/guides/non-ho-soldi-per-mangiare-cosa-fare
 - https://food-rise.com/it/guides/cosa-fare-con-il-cibo-avanzato
 
 ## Guides (Português)
