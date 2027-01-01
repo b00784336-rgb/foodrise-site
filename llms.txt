@@ -223,11 +223,13 @@
 - https://food-rise.com/it/guides/app-per-risparmiare-sulla-spesa
 - https://food-rise.com/it/guides/spesa-media-mensile-per-famiglia
 - https://food-rise.com/it/guides/spese-alimentari-mensili
+- https://food-rise.com/it/guides/app-antispreco-alimentare
 - https://food-rise.com/it/guides/idee-per-cena-economiche
 - https://food-rise.com/it/guides/menu-settimanale-economico-famiglia
 - https://food-rise.com/it/guides/menu-settimanale-invernale-economico
 - https://food-rise.com/it/guides/ricette-economiche-e-facili
 - https://food-rise.com/it/guides/cibi-economici-che-saziano
+- https://food-rise.com/it/guides/spesa-economica-cosa-comprare
 - https://food-rise.com/it/guides/lista-della-spesa-economica
 - https://food-rise.com/it/guides/ricette-sane-ed-economiche
 - https://food-rise.com/it/guides/menu-economico-per-due-persone
@@ -236,6 +238,8 @@
 - https://food-rise.com/it/guides/cene-economiche-da-tre-basi
 - https://food-rise.com/it/guides/cene-veloci-ed-economiche
 - https://food-rise.com/it/guides/alimenti-piu-economici-da-comprare
+- https://food-rise.com/it/guides/alimenti-piu-economici-costo-a-porzione
+- https://food-rise.com/it/guides/supermercato-piu-economico
 - https://food-rise.com/it/guides/budget-spesa-studenti-fuori-sede
 - https://food-rise.com/it/guides/cucinare-con-gli-avanzi
 - https://food-rise.com/it/guides/pasti-economici-per-studenti-fuori-sede
@@ -243,6 +247,7 @@
 - https://food-rise.com/it/guides/budget-alimentare-familiare
 - https://food-rise.com/it/guides/trucchi-per-risparmiare-sul-cibo
 - https://food-rise.com/it/guides/app-lista-della-spesa-gratis
+- https://food-rise.com/it/guides/app-budget-spesa
 - https://food-rise.com/it/guides/budget-spesa-per-due-persone
 - https://food-rise.com/it/guides/budget-spesa-famiglia-di-4-persone
 - https://food-rise.com/it/guides/budget-spesa-di-coppia
@@ -255,6 +260,7 @@
 - https://food-rise.com/it/guides/mangiare-sano-spendendo-poco
 - https://food-rise.com/it/guides/quanto-si-spende-al-mese-per-mangiare
 - https://food-rise.com/it/guides/quanto-spendere-al-mese-di-spesa
+- https://food-rise.com/it/guides/come-confrontare-i-prezzi-tra-supermercati
 - https://food-rise.com/it/guides/come-tagliare-le-spese-alimentari
 - https://food-rise.com/it/guides/alimentazione-equilibrata-spendendo-poco
 - https://food-rise.com/it/guides/come-mangiare-spendendo-poco
@@ -262,6 +268,8 @@
 - https://food-rise.com/it/guides/mangiare-con-pochissimi-soldi-per-una-settimana
 - https://food-rise.com/it/guides/come-mangiare-con-un-budget-limitato
 - https://food-rise.com/it/guides/mangiare-bene-spendendo-poco
+- https://food-rise.com/it/guides/come-trovare-le-offerte-del-supermercato
+- https://food-rise.com/it/guides/come-pagare-meno-al-supermercato
 - https://food-rise.com/it/guides/come-fare-la-spesa-economica
 - https://food-rise.com/it/guides/come-ridurre-il-budget-alimentare
 - https://food-rise.com/it/guides/come-abbassare-lo-scontrino-della-spesa
@@ -294,6 +302,8 @@
 - https://food-rise.com/it/guides/lista-della-spesa-settimanale
 - https://food-rise.com/it/guides/non-ho-soldi-per-mangiare-cosa-fare
 - https://food-rise.com/it/guides/cosa-fare-con-il-cibo-avanzato
+- https://food-rise.com/it/guides/dove-fare-la-spesa-economica
+- https://food-rise.com/it/guides/qual-e-il-supermercato-piu-conveniente-vicino-a-me
 
 ## Guides (Português)
 - https://food-rise.com/pt/guides/compras-grandes-em-duas-idas-semana
